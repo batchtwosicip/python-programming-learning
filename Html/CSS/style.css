@@ -1,0 +1,29 @@
+body {
+    background-image: url("../my-district/images/img\ 02.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+h2 {
+    font-size: 30px;
+}
+.sty01 {
+    color: blue;
+}
+#sty02 {
+    color: black;
+    border: 2px solid red;
+    background-color: yellow;
+}
+
+.textstyle01 {
+    color: red;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px rgb(7, 20, 196);
+    font-family: 'nexa', bold;
+
+}
